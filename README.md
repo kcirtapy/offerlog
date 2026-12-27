@@ -12,7 +12,10 @@ The floating overlay stays on top while you switch between apps, and you can dra
 
 ## Screenshots
 
-| Dashboard | Fixing a mistake | Floating overlay | Overlay, expanded |
-| :---: | :---: | :---: | :---: |
-| <img src="media/dashboard.jpg" alt="Main screen showing a 51% acceptance rate above a grid of green and red squares" width="200"> | <img src="media/edit-square.jpg" alt="A declined square selected, with buttons to mark it accepted, delete it or insert an offer beside it" width="200"> | <img src="media/overlay.jpg" alt="The small slider floating over a map, with red arrows pointing to it" width="200"> | <img src="media/overlay-expanded.jpg" alt="The overlay opened over a map, showing projections, the grid and an undo button" width="200"> |
-| Your rate, what the next offer would do to it, and your last 100 offers | Tap a square to see when it was logged, then change it, delete it or insert one beside it | Slide left for accept, right for decline | Tap the overlay to see the grid without leaving the app you're in |
+| Dashboard | Fixing a mistake |
+| :---: | :---: |
+| <img src="media/dashboard.jpg" alt="Main screen showing a 51% acceptance rate above a grid of green and red squares" width="260"> | <img src="media/edit-square.jpg" alt="A declined square selected, with buttons to mark it accepted, delete it or insert an offer beside it" width="260"> |
+| Your rate, what the next offer would do to it, and your last 100 offers | Tap a square to see when it was logged, then change it, delete it or insert one beside it |
+| **Floating overlay** | **Overlay, expanded** |
+| <img src="media/overlay.jpg" alt="The small slider floating over a map, with red arrows pointing to it" width="260"> | <img src="media/overlay-expanded.jpg" alt="The overlay opened over a map, showing projections, the grid and an undo button" width="260"> |
+| Slide left for accept, right for decline | Tap the overlay to see the grid without leaving the app you're in |
