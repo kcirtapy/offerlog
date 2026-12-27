@@ -6,9 +6,9 @@ Offer Log is a manual tracking app for Android. It helps delivery and rideshare 
 
 The floating overlay stays on top while you switch between apps, and you can drag it anywhere on the screen.
 
-[<img src="media/demo.gif" alt="Screen recording of the overlay staying on top of the home screen, a browser and a calendar while it is dragged around" width="280">](media/demo.mp4)
+<img src="media/demo.gif" alt="Screen recording of the overlay staying on top of the home screen, a browser and a calendar while it is dragged around" width="280">
 
-[Watch the full-quality video](media/demo.mp4)
+[Download the full-quality video](media/demo.mp4?raw=true) (MP4, 5 MB)
 
 ## Screenshots
 
